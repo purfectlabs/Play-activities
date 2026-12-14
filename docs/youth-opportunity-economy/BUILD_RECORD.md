@@ -160,6 +160,7 @@ These were not settled in the latest direction. They belong on the build record 
 
 ## Related documents
 
+- [IDEA_BOARD.md](IDEA_BOARD.md): the working board of ideas to build, keep, decide, or defer
 - [PRODUCT_SPEC.md](PRODUCT_SPEC.md): age rules, safety, and the earlier feature list
 - [PILOT_PLAN.md](PILOT_PLAN.md): the first validation group
 - [BRAND.md](BRAND.md): name and visual direction
