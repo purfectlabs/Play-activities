@@ -96,6 +96,23 @@ A listing can produce a short agreement the parties accept:
 
 Fulfillment is marked by the organization and, for a minor, the supervising adult. FirstGig stores that status. It does not collect the payment named in the agreement.
 
+## Visual-first screens
+
+People scan. The user-facing and employer-facing screens should lead with images, short labels, and motion, not paragraphs.
+
+Required visual pieces:
+
+- Hero image on the youth home and the employer home
+- Reels or short demos for portfolio work, employer listings, and interviews
+- Category tiles, in the spirit of a marketplace category row: Design, Marketing, Writing, Video, Web, Research, Training, Internship
+- Listing cards that show the category image, title, and value before any longer description
+
+Copy stays short. Detail can sit behind the card.
+
+Interviews are optional. A listing may offer a supervised interview. It is not required to apply. For a minor, the supervising adult can see that an interview was requested.
+
+AI-generated imagery is acceptable for heroes, category tiles, and demo reels when real portfolio media is not available. Real work examples replace the generated image when a person or organization uploads one.
+
 ## AI
 
 Use AI where it helps someone find or create a real opportunity.

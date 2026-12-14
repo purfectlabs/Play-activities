@@ -27,6 +27,10 @@ Columns:
 | AI matching | Both | Match on skills, portfolio evidence, age band, and interests. |
 | Opportunity chat | People | Agentic chat to find internships, training, and projects the person can take. |
 | Admin verification queue | Both | See pending, verified, and failed signups. |
+| Visual-first screens | Both | Heroes, reels, and short labels. Little paragraph copy. |
+| Marketplace categories | Both | Design, Marketing, Writing, Video, Web, Research, Training, Internship. |
+| AI imagery for heroes and demos | Both | Use generated images until real portfolio or listing media exists. |
+| Optional interviews | Both | A listing may offer a supervised interview. Not required to apply. |
 
 ## Keep
 
@@ -63,6 +67,7 @@ Columns:
 | Fraud | Duplicate accounts, fake portfolios, disappearing organizations. |
 | Boosted listings in version 1 | Allowed or held. |
 | Portfolio help at launch | Volunteer only, or also paid. |
+| Interview rules | Who may request one, and whether a parent joins for anyone under 18. |
 | FirstGig name | Trademark and domain check. |
 
 ## Later

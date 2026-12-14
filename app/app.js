@@ -13,7 +13,21 @@ const seedProjects = [
   project("research", "Research local competitors", "Corner Oven Bakery", "Beginner", "8 hours", "Research", 75, 16, "Compare five nearby bakeries on menu, price, and social presence. No customer contact.", true),
   project("social", "Create social media graphics", "Corner Oven Bakery", "Beginner", "6 hours", "Design", 100, 16, "Six square graphics for a two-week pastry campaign.", true),
   project("site", "Build a nonprofit website", "Riverbend Youth Arts", "Team project", "Mentorship included", "Web", 300, 16, "A simple public site with a program list, volunteer form, and contact page.", true),
+  project("reel", "Cut a 20-second bakery reel", "Corner Oven Bakery", "Beginner", "4 hours", "Video", 80, 16, "A short vertical clip from photos the bakery already has.", true),
+  project("training", "Portfolio basics session", "FirstGig training", "Training", "90 minutes", "Training", 0, 13, "A supervised session on showing work with photos and links.", true),
+  project("intern", "Shop-floor marketing internship", "Corner Oven Bakery", "Internship", "4 weeks", "Internship", 0, 16, "A supervised internship. Any pay is arranged outside FirstGig.", true),
   project("challenge", "Neighborhood story challenge", "FirstGig discovery", "Personal project", "2 weeks", "Writing", 0, 13, "Interview a local maker, write a short profile, and add it to a private portfolio.", true),
+];
+
+const categories = [
+  ["Design", "media/cat-design.jpg"],
+  ["Marketing", "media/cat-marketing.jpg"],
+  ["Writing", "media/cat-writing.jpg"],
+  ["Video", "media/cat-video.jpg"],
+  ["Web", "media/cat-web.jpg"],
+  ["Research", "media/cat-research.jpg"],
+  ["Training", "media/cat-training.jpg"],
+  ["Internship", "media/cat-internship.jpg"],
 ];
 
 function project(id, title, business, level, hours, kind, budget, minAge, summary, listed) {
@@ -36,6 +50,8 @@ function freshState() {
     withdrawn: { maya: false, jordan: false },
     reports: [],
     businessVerified: true,
+    category: "All",
+    interviews: {},
   };
 }
 
@@ -102,13 +118,35 @@ function canApply(project) {
   return project.listed;
 }
 
+function categoryImage(kind) {
+  const match = categories.find(([name]) => name === kind);
+  return match ? match[1] : "media/cat-design.jpg";
+}
+
 function visibleProjects() {
   return state.projects.filter((project) => {
     if (!project.listed && state.role !== "owner") return false;
-    if (state.role === "jordan") return project.budget === 0;
+    if (state.category && state.category !== "All" && project.kind !== state.category) return false;
+    if (state.role === "jordan") return project.minAge <= 15;
     if (state.role === "maya") return true;
-    return project.budget > 0;
+    return true;
   });
+}
+
+function categoryRow() {
+  const chips = [["All", ""]].concat(categories).map(([name, image]) => {
+    const on = state.category === name ? " on" : "";
+    const img = image ? `<img src="${image}" alt="">` : "";
+    return `<button type="button" class="cat${on}" data-category="${name}">${img}<span>${name}</span></button>`;
+  }).join("");
+  return `<div class="cats" aria-label="Categories">${chips}</div>`;
+}
+
+function reelRow(kind) {
+  const reels = kind === "employer"
+    ? [["media/reel-employer.jpg", "Post a listing"], ["media/cat-marketing.jpg", "See the work"], ["media/reel-interview.jpg", "Interview"]]
+    : [["media/reel-portfolio.jpg", "Show the work"], ["media/reel-interview.jpg", "Interview"], ["media/cat-design.jpg", "Make something"]];
+  return `<div class="reels">${reels.map(([src, label]) => `<figure class="reel"><img src="${src}" alt=""><figcaption>${label}</figcaption></figure>`).join("")}</div>`;
 }
 
 function navItems() {
@@ -127,14 +165,13 @@ function renderDock(current) {
 function projectCard(item) {
   const work = state.work[item.id];
   const status = work ? work.status : item.listed ? "Open" : "Draft";
-  return `<article class="card">
+  return `<article class="card media-card">
+    <img src="${categoryImage(item.kind)}" alt="">
     <span class="pill">${escapeHtml(item.kind)}</span>
     <h3>${escapeHtml(item.title)}</h3>
-    <p class="meta">${escapeHtml(item.business)} · ${escapeHtml(item.level)} · ${escapeHtml(item.hours)}</p>
-    <p>${escapeHtml(item.summary)}</p>
     <p class="price">${money(item.budget)}</p>
     <p class="meta">${escapeHtml(status)}</p>
-    <a class="btn secondary" href="#/project/${item.id}">Open project</a>
+    <a class="btn secondary" href="#/project/${item.id}">Open</a>
   </article>`;
 }
 
@@ -148,32 +185,37 @@ function gateNote() {
 function homeYouth() {
   const person = people[state.role];
   const featured = visibleProjects().slice(0, 3);
-  return `<section class="hero">
-    <p class="pill clay">${person.band} · age ${person.age}</p>
-    <h1>Everyone deserves a first opportunity.</h1>
-    <p class="lede">${person.canPaid ? "Paid projects are supervised, remote, and limited to non-hazardous work." : "At 14, this view is discovery only. Paid employer projects stay hidden."}</p>
-    ${gateNote()}
-    <div class="actions">
-      <a class="btn" href="#/explore">Explore projects</a>
-      <a class="btn secondary" href="#/community">Find your community</a>
+  return `<section class="hero-visual">
+    <img src="media/hero-youth.jpg" alt="">
+    <div class="hero-copy">
+      <p class="pill clay">${person.band}</p>
+      <h1>First opportunity.</h1>
+      <a class="btn" href="#/explore">Explore</a>
     </div>
   </section>
+  ${gateNote()}
+  ${reelRow("youth")}
+  ${categoryRow()}
   <div class="grid">${featured.map(projectCard).join("")}</div>`;
 }
 
 function homeOwner() {
   const drafts = state.projects.filter((item) => !item.listed && item.business === "Corner Oven Bakery");
   const listed = state.projects.filter((item) => item.listed && item.budget > 0);
-  return `<section class="hero">
-    <p class="pill clay">Business studio</p>
-    <h1>Turn a need into projects.</h1>
-    <p class="lede">Describe the work. Edit the split. Record a budget commitment before a project is listed. The generator is local and rule-based until an AI key is connected.</p>
-    <a class="btn clay" href="#/create">Create opportunities</a>
+  return `<section class="hero-visual">
+    <img src="media/hero-employer.jpg" alt="">
+    <div class="hero-copy">
+      <p class="pill clay">Employer</p>
+      <h1>Post the work.</h1>
+      <a class="btn clay" href="#/create">Create listing</a>
+    </div>
   </section>
+  ${reelRow("employer")}
+  ${categoryRow()}
   <div class="grid">
-    <article class="card"><h3>Drafts</h3><p>${drafts.length} projects waiting for approval.</p></article>
-    <article class="card"><h3>Listed</h3><p>${listed.length} funded projects are open.</p></article>
-    <article class="card"><h3>Verified business</h3><p>Corner Oven Bakery is marked verified for this pilot.</p></article>
+    <article class="card media-card"><img src="media/cat-design.jpg" alt=""><h3>${drafts.length} drafts</h3></article>
+    <article class="card media-card"><img src="media/cat-internship.jpg" alt=""><h3>${listed.length} live</h3></article>
+    <article class="card media-card"><img src="media/reel-interview.jpg" alt=""><h3>Interviews</h3><p class="meta">Optional</p></article>
   </div>`;
 }
 
@@ -194,7 +236,7 @@ function homeAdult(kind) {
 function explore() {
   const person = people[state.role];
   const heading = state.role === "owner" ? "Listed projects" : person.canPaid ? "Projects you can apply for" : "Discovery projects";
-  return `<h1>${heading}</h1>${gateNote()}<div class="grid">${visibleProjects().map(projectCard).join("")}</div>`;
+  return `<h1>${heading}</h1>${gateNote()}${categoryRow()}<div class="grid">${visibleProjects().map(projectCard).join("")}</div>`;
 }
 
 function projectView(id) {
@@ -228,10 +270,11 @@ function projectView(id) {
       <span class="pill">${escapeHtml(item.kind)}</span>
       <h1>${escapeHtml(item.title)}</h1>
       <p class="meta">${escapeHtml(item.business)} · ${escapeHtml(item.hours)} · ages ${item.minAge}+</p>
-      <p>${escapeHtml(item.summary)}</p>
+      <img class="detail-image" src="${categoryImage(item.kind)}" alt="">
       <p class="price">${money(item.budget)}</p>
-      <p>${escapeHtml(item.deliverable)}</p>
-      <p class="meta">Supervisor: ${escapeHtml(item.mentor)}. ${escapeHtml(item.safety)}</p>
+      <p class="meta">${escapeHtml(item.hours)} · ${escapeHtml(item.safety)}</p>
+      <p class="meta">Interview: ${state.interviews[id] ? "Requested" : "Optional"}</p>
+      ${(state.role === "maya" || state.role === "jordan" || state.role === "owner") ? `<button class="btn secondary" data-interview="${id}">Request interview</button>` : ""}
       <p class="meta">Status: ${escapeHtml(mineStatus(work, state.role))}</p>
       ${action}
     </article>`;
@@ -489,6 +532,21 @@ app.addEventListener("click", (event) => {
   const confirmId = target.getAttribute("data-confirm");
   if (confirmId) {
     workFor(confirmId).status = "confirmed";
+    save();
+    render();
+    return;
+  }
+  const categoryNode = target.closest("[data-category]");
+  const category = categoryNode ? categoryNode.getAttribute("data-category") : null;
+  if (category) {
+    state.category = category;
+    save();
+    render();
+    return;
+  }
+  const interviewId = target.getAttribute("data-interview");
+  if (interviewId) {
+    state.interviews[interviewId] = true;
     save();
     render();
     return;
