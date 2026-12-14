@@ -231,6 +231,8 @@ Version 1 does not implement billing. The pilot records whether a business will 
 - Public portfolio visibility for ages 16–17 after consent
 - Trademark and domain check for FirstGig
 
-## Related document
+## Related documents
 
 The pilot that tests this spec is in [PILOT_PLAN.md](PILOT_PLAN.md).
+
+The later product direction, including two-sided signup, US verification, listings without platform payments, agreements, portfolios, and AI matching, is in [BUILD_RECORD.md](BUILD_RECORD.md). Where the two differ, the build record is the current direction for the next build.

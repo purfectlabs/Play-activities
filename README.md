@@ -4,6 +4,7 @@ This public repository holds planning documents for FirstGig, a working name for
 
 The planning documents are not legal advice. The version 1 app is a pilot with sample data. It records budget commitments and does not move money.
 
+- [Build record](docs/youth-opportunity-economy/BUILD_RECORD.md): the current direction for the next build, including both sides of the platform, US verification, listings, agreements, portfolios, and AI.
 - [Product spec](docs/youth-opportunity-economy/PRODUCT_SPEC.md): mission, age rules, first features, safety requirements, competitors, and untested pricing.
 - [Pilot plan](docs/youth-opportunity-economy/PILOT_PLAN.md): 10 businesses, one school or youth organization, 30–50 young people, and the checks that decide whether the idea should proceed.
 - [Brand direction](docs/youth-opportunity-economy/BRAND.md): working name, voice, and visual system.
