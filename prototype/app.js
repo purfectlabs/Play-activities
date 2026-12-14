@@ -46,7 +46,7 @@ const projects = [
   {
     id: "challenge",
     title: "Neighborhood story challenge",
-    business: "FirstGig discovery",
+    business: "Callback discovery",
     level: "Personal project",
     hours: "2 weeks",
     kind: "Writing",
@@ -191,7 +191,7 @@ function homeYouth() {
     <img src="media/hero-youth.jpg" alt="">
     <div class="hero-copy">
       <p class="pill clay">${person.band}</p>
-      <h1>First opportunity.</h1>
+      <h1>Get the callback.</h1>
       <a class="btn" href="#/explore">Explore</a>
     </div>
   </section>

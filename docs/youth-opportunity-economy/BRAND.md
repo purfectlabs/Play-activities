@@ -1,12 +1,12 @@
-# FirstGig brand
+# Callback brand
 
-Working name: **FirstGig**. Tagline: **Everyone deserves a first opportunity.**
+Working name: **Callback**. Tagline: **Get the callback.**
 
-The name is provisional. Launchpad was set aside. FirstGig is the working name because it says the product in two words: a first piece of real work. It has not been checked for trademark or domain availability. Other unchecked names remain YouthWorks, NextForge, SkillSpring, and FutureFoundry.
+The name is provisional. It refers to the moment someone is called back for the role. Launchpad and FirstGig were set aside: Launchpad felt wrong, and FirstGig sounded like freelancing. Callback has not been checked for trademark or domain availability. Other unchecked names remain Fame, Rudy, Drumline, Runway, YouthWorks, NextForge, SkillSpring, and FutureFoundry.
 
 ## Position
 
-FirstGig creates opportunities. A young person can start without experience, and a business can turn a real need into a project that young person can finish and show.
+Callback creates opportunities. A young person can start without experience, and a business can turn a real need into a project that young person can finish and show.
 
 The voice is direct and specific. It talks about work, hours, budgets, and finished pieces. It sounds current without sounding like a game, and it stays clear enough for a parent or a school coordinator.
 
@@ -34,7 +34,7 @@ The look is night-shift and forward-facing: dark field, sharp type, and a mint s
 
 Type: **Syne** for headlines, **Space Grotesk** for interface text. If those fonts do not load, the app falls back to a system sans.
 
-Mark: two rising steps in mint and ice, a first step and a next step. Wordmark is FirstGig in Syne.
+Mark: two rising steps in mint and ice, a first step and a next step. Wordmark is Callback in Syne.
 
 Wireframe mode stays light and plain so structure can be reviewed without the visual system.
 

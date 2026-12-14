@@ -1,4 +1,6 @@
-# FirstGig idea board
+# Callback idea board
+
+Working name: **Callback**. The name means getting called back for the role. It is not a freelance marketplace name.
 
 Working board for ideas the product will build on. Status is the current plan, not a finished feature.
 
@@ -16,7 +18,7 @@ Columns:
 | Organization signup | Organizations | Companies, small businesses, nonprofits, schools, training programs. |
 | US verification | Organizations | US phone, EIN check, business name and address, human review. Method not final. |
 | Listing types | Organizations | Internship, training, scoped project. |
-| Value or pay range | Organizations | Optional. Payment stays outside FirstGig. |
+| Value or pay range | Organizations | Optional. Payment stays outside Callback. |
 | People signup | People | Young people plus parents, schools, and mentors. |
 | Age bands | People | 13–15 discovery and training. 16–24 internships, training, and projects where the law allows. |
 | Work examples and portfolio links | People | Submit what exists. The person manages the portfolio. |
@@ -68,7 +70,7 @@ Columns:
 | Boosted listings in version 1 | Allowed or held. |
 | Portfolio help at launch | Volunteer only, or also paid. |
 | Interview rules | Who may request one, and whether a parent joins for anyone under 18. |
-| FirstGig name | Trademark and domain check. |
+| Callback name | Trademark and domain check. |
 
 ## Later
 

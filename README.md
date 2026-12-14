@@ -1,6 +1,6 @@
-# FirstGig planning
+# Callback planning
 
-This public repository holds planning documents for FirstGig, a working name for a youth opportunity-creation platform. The name and the other names in the spec have not been checked for trademark or domain availability.
+This public repository currently holds planning documents for Callback, a working name for a youth opportunity platform. The intended home is a separate repository. Callback has not been checked for trademark or domain availability. FirstGig was set aside because it sounded like freelancing.
 
 The planning documents are not legal advice. The version 1 app is a pilot with sample data. It records budget commitments and does not move money.
 

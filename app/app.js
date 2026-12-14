@@ -1,4 +1,4 @@
-const STORAGE_KEY = "firstgig-pilot-v1";
+const STORAGE_KEY = "callback-pilot-v1";
 
 const people = {
   maya: { name: "Maya Chen", age: 16, band: "Build", canPaid: true, minor: true },
@@ -14,9 +14,9 @@ const seedProjects = [
   project("social", "Create social media graphics", "Corner Oven Bakery", "Beginner", "6 hours", "Design", 100, 16, "Six square graphics for a two-week pastry campaign.", true),
   project("site", "Build a nonprofit website", "Riverbend Youth Arts", "Team project", "Mentorship included", "Web", 300, 16, "A simple public site with a program list, volunteer form, and contact page.", true),
   project("reel", "Cut a 20-second bakery reel", "Corner Oven Bakery", "Beginner", "4 hours", "Video", 80, 16, "A short vertical clip from photos the bakery already has.", true),
-  project("training", "Portfolio basics session", "FirstGig training", "Training", "90 minutes", "Training", 0, 13, "A supervised session on showing work with photos and links.", true),
-  project("intern", "Shop-floor marketing internship", "Corner Oven Bakery", "Internship", "4 weeks", "Internship", 0, 16, "A supervised internship. Any pay is arranged outside FirstGig.", true),
-  project("challenge", "Neighborhood story challenge", "FirstGig discovery", "Personal project", "2 weeks", "Writing", 0, 13, "Interview a local maker, write a short profile, and add it to a private portfolio.", true),
+  project("training", "Portfolio basics session", "Callback training", "Training", "90 minutes", "Training", 0, 13, "A supervised session on showing work with photos and links.", true),
+  project("intern", "Shop-floor marketing internship", "Corner Oven Bakery", "Internship", "4 weeks", "Internship", 0, 16, "A supervised internship. Any pay is arranged outside Callback.", true),
+  project("challenge", "Neighborhood story challenge", "Callback discovery", "Personal project", "2 weeks", "Writing", 0, 13, "Interview a local maker, write a short profile, and add it to a private portfolio.", true),
 ];
 
 const categories = [
@@ -189,7 +189,7 @@ function homeYouth() {
     <img src="media/hero-youth.jpg" alt="">
     <div class="hero-copy">
       <p class="pill clay">${person.band}</p>
-      <h1>First opportunity.</h1>
+      <h1>Get the callback.</h1>
       <a class="btn" href="#/explore">Explore</a>
     </div>
   </section>

@@ -1,16 +1,16 @@
-# FirstGig build record
+# Callback build record
 
-Working name: **FirstGig**. This is the record of what the product should be built on after the December 13, 2026 direction. It updates the earlier paid-project pilot. It is not legal advice.
+Working name: **Callback**. This is the record of what the product should be built on after the December 13, 2026 direction. It updates the earlier paid-project pilot. It is not legal advice.
 
 The current pilot app in `app/` still follows the earlier loop: generated projects, recorded budget commitments, and supervisor confirmation. That app is a design and flow sample. The next build should follow this record.
 
 ## What changed
 
-FirstGig is a two-sided opportunity platform. Organizations post internships, training, and project listings. Young people sign up, show work, and find those listings. The platform does not collect payment, hold credits, or move money.
+Callback is a two-sided opportunity platform. Organizations post internships, training, and project listings. Young people sign up, show work, and find those listings. The platform does not collect payment, hold credits, or move money.
 
-Listings may show a value, a pay range, a stipend, or that the listing is unpaid training. Any payment happens between the parties, outside FirstGig.
+Listings may show a value, a pay range, a stipend, or that the listing is unpaid training. Any payment happens between the parties, outside Callback.
 
-A listing can lead to a simple agreement or contract record that the parties fulfill. FirstGig keeps the record of what was agreed and whether the work was marked complete. It does not enforce payment.
+A listing can lead to a simple agreement or contract record that the parties fulfill. Callback keeps the record of what was agreed and whether the work was marked complete. It does not enforce payment.
 
 ## Side one: organizations
 
@@ -49,7 +49,7 @@ People can submit:
 - Portfolio links, if they have any
 - A short note of what they want to learn or do
 
-They can manage their own portfolio. FirstGig can also offer help putting work on the portfolio. That help may come from volunteers or from paid helpers. Who pays a helper, and whether that payment ever touches the platform, is undecided. The first version can offer volunteer help and leave paid portfolio help as a later choice.
+They can manage their own portfolio. Callback can also offer help putting work on the portfolio. That help may come from volunteers or from paid helpers. Who pays a helper, and whether that payment ever touches the platform, is undecided. The first version can offer volunteer help and leave paid portfolio help as a later choice.
 
 ## United States first, global later
 
@@ -72,7 +72,7 @@ Allowed on a listing:
 - Training
 - Project
 - Optional value or pay range
-- Optional note that compensation is arranged outside FirstGig
+- Optional note that compensation is arranged outside Callback
 
 Possible later, undecided:
 
@@ -94,7 +94,7 @@ A listing can produce a short agreement the parties accept:
 - Who supervises, if the young person is under 18
 - How completion is marked
 
-Fulfillment is marked by the organization and, for a minor, the supervising adult. FirstGig stores that status. It does not collect the payment named in the agreement.
+Fulfillment is marked by the organization and, for a minor, the supervising adult. Callback stores that status. It does not collect the payment named in the agreement.
 
 ## Visual-first screens
 
@@ -162,7 +162,7 @@ These were not settled in the latest direction. They belong on the build record 
 - Fraud: duplicate accounts, fake portfolios, and organizations that disappear after a listing
 - Whether boosted listings are allowed in the first US version
 - Whether portfolio help is volunteer-only at launch
-- Trademark and domain check for FirstGig
+- Trademark and domain check for Callback
 
 ## Build order
 

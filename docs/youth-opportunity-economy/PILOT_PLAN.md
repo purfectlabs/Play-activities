@@ -1,6 +1,6 @@
-# FirstGig pilot plan
+# Callback pilot plan
 
-Working name: **FirstGig**. See [PRODUCT_SPEC.md](PRODUCT_SPEC.md) for age rules, features, and safety requirements.
+Working name: **Callback**. See [PRODUCT_SPEC.md](PRODUCT_SPEC.md) for age rules, features, and safety requirements.
 
 This pilot is a validation exercise. It is not a public launch, a district rollout, or a payment product.
 
