@@ -1,14 +1,14 @@
-# Launchpad brand
+# FirstGig brand
 
-Working name: **Launchpad**. Tagline: **Your future starts here.**
+Working name: **FirstGig**. Tagline: **Everyone deserves a first opportunity.**
 
-This is a design direction for the clickable prototype. The name has not been checked for trademark or domain availability. Other unchecked names remain FirstGig, YouthWorks, NextForge, SkillSpring, and FutureFoundry.
+The name is provisional. Launchpad was set aside. FirstGig is the working name because it says the product in two words: a first piece of real work. It has not been checked for trademark or domain availability. Other unchecked names remain YouthWorks, NextForge, SkillSpring, and FutureFoundry.
 
 ## Position
 
-Launchpad creates opportunities. A young person can start without experience, and a business can turn a real need into a project that young person can finish and show.
+FirstGig creates opportunities. A young person can start without experience, and a business can turn a real need into a project that young person can finish and show.
 
-The voice is direct, warm, and specific. It talks about work, hours, budgets, and finished pieces. It avoids internship-board language and avoids talking down to teenagers.
+The voice is direct and specific. It talks about work, hours, budgets, and finished pieces. It sounds current without sounding like a game, and it stays clear enough for a parent or a school coordinator.
 
 ## Audience
 
@@ -19,22 +19,27 @@ The voice is direct, warm, and specific. It talks about work, hours, budgets, an
 
 ## Visual system
 
+The look is night-shift and forward-facing: dark field, sharp type, and a mint signal color. It should feel like a tool for the next few years, not a school portal and not a social feed.
+
 | Token | Value | Use |
 | --- | --- | --- |
-| Ink | `#1C1914` | Text, primary buttons |
-| Paper | `#F4EFE6` | Page background |
-| Card | `#FFFCF7` | Surfaces |
-| Clay | `#C4512C` | Action, money, focus |
-| Pine | `#1F6B4A` | Verified, confirmed, safe |
-| Line | `#E4D9C8` | Borders |
-| Muted | `#6F675C` | Secondary text |
+| Night | `#071018` | Page background |
+| Panel | `#101C27` | Cards and bars |
+| Ice | `#E7F2F6` | Text |
+| Mist | `#8AA0AD` | Secondary text |
+| Line | `#243646` | Borders |
+| Mint | `#5CF0C8` | Action, verified, focus |
+| Pulse | `#7AA7FF` | Links and secondary signal |
+| Amber | `#FFB15C` | Budgets |
 
-Type: **Fraunces** for headlines, **Outfit** for interface text. If those fonts do not load, the prototype falls back to Georgia and a system sans.
+Type: **Syne** for headlines, **Space Grotesk** for interface text. If those fonts do not load, the app falls back to a system sans.
 
-Mark: a simple stepped “L” that reads as a first step up. Wordmark is Launchpad in Fraunces.
+Mark: two rising steps in mint and ice, a first step and a next step. Wordmark is FirstGig in Syne.
 
-## Prototype
+Wireframe mode stays light and plain so structure can be reviewed without the visual system.
 
-The clickable prototype is in [`prototype/`](../../prototype/). It uses sample data only. It does not create accounts, move money, or store personal information.
+## Prototype and version 1
 
-Open `prototype/index.html` through a local server. Use the role switcher to move between a 16-year-old, a 14-year-old, a business owner, a parent, and a school coordinator. Use **Wireframe** to see the same screens as structure-only layouts.
+The clickable prototype is in [`prototype/`](../../prototype/). The version 1 pilot app is in [`app/`](../../app/). Both use sample data. Neither moves money.
+
+Open `app/index.html` through a local server for the working pilot. Open `prototype/index.html` for the wireframe and design screens. Use the role switcher to move between a 16-year-old, a 14-year-old, a business owner, a parent, and a school coordinator.

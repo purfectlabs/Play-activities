@@ -46,7 +46,7 @@ const projects = [
   {
     id: "challenge",
     title: "Neighborhood story challenge",
-    business: "Launchpad discovery",
+    business: "FirstGig discovery",
     level: "Personal project",
     hours: "2 weeks",
     kind: "Writing",
@@ -168,7 +168,7 @@ function homeYouth() {
     : "At 14, this view is discovery only. Paid employer projects stay hidden.";
   return `<section class="hero">
     <p class="pill clay">${person.band} · age ${person.age}</p>
-    <h1>Your future starts here.</h1>
+    <h1>Everyone deserves a first opportunity.</h1>
     <p class="lede">Discover what you’re good at. Build something real. ${paidNote}</p>
     <div class="actions">
       <a class="btn" href="#/explore">Explore projects</a>
