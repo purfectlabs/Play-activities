@@ -46,7 +46,7 @@ const projects = [
   {
     id: "challenge",
     title: "Neighborhood story challenge",
-    business: "Launchpad discovery",
+    business: "Callback discovery",
     level: "Personal project",
     hours: "2 weeks",
     kind: "Writing",
@@ -148,16 +148,37 @@ function renderDock(current) {
     .join("");
 }
 
+const categoryImages = {
+  Design: "media/cat-design.jpg",
+  Research: "media/cat-research.jpg",
+  Web: "media/cat-web.jpg",
+  Writing: "media/cat-writing.jpg",
+  Marketing: "media/cat-marketing.jpg",
+  Video: "media/cat-video.jpg",
+  Training: "media/cat-training.jpg",
+  Internship: "media/cat-internship.jpg",
+};
+
 function projectCard(project) {
-  return `<article class="card">
+  const image = categoryImages[project.kind] || "media/cat-design.jpg";
+  return `<article class="card media-card">
+    <img src="${image}" alt="">
     <span class="pill">${project.kind}</span>
     <h3>${project.title}</h3>
-    <p class="meta">${project.business} · ${project.level} · ${project.hours}</p>
-    <p>${project.summary}</p>
     <p class="price">${money(project.budget)}</p>
-    <p class="meta">${statusFor(project.id)}</p>
-    <a class="btn secondary" href="#/project/${project.id}">Open project</a>
+    <a class="btn secondary" href="#/project/${project.id}">Open</a>
   </article>`;
+}
+
+function categoryRow() {
+  return `<div class="cats">${["Design", "Marketing", "Writing", "Video", "Web", "Research", "Training", "Internship"].map((name) => `<a class="cat" href="#/explore"><img src="${categoryImages[name]}" alt=""><span>${name}</span></a>`).join("")}</div>`;
+}
+
+function reelRow(kind) {
+  const reels = kind === "employer"
+    ? [["media/reel-employer.jpg", "Post a listing"], ["media/cat-marketing.jpg", "See the work"], ["media/reel-interview.jpg", "Interview"]]
+    : [["media/reel-portfolio.jpg", "Show the work"], ["media/reel-interview.jpg", "Interview"], ["media/cat-design.jpg", "Make something"]];
+  return `<div class="reels">${reels.map(([src, label]) => `<figure class="reel"><img src="${src}" alt=""><figcaption>${label}</figcaption></figure>`).join("")}</div>`;
 }
 
 function homeYouth() {
@@ -166,36 +187,30 @@ function homeYouth() {
   const paidNote = person.canPaid
     ? "Paid projects are supervised, remote, and limited to non-hazardous work."
     : "At 14, this view is discovery only. Paid employer projects stay hidden.";
-  return `<section class="hero">
-    <p class="pill clay">${person.band} · age ${person.age}</p>
-    <h1>Your future starts here.</h1>
-    <p class="lede">Discover what you’re good at. Build something real. ${paidNote}</p>
-    <div class="actions">
-      <a class="btn" href="#/explore">Explore projects</a>
-      <a class="btn secondary" href="#/community">Find your community</a>
+  return `<section class="hero-visual">
+    <img src="media/hero-youth.jpg" alt="">
+    <div class="hero-copy">
+      <p class="pill clay">${person.band}</p>
+      <h1>Get the callback.</h1>
+      <a class="btn" href="#/explore">Explore</a>
     </div>
   </section>
-  <div class="grid">
-    <article class="card"><h3>Gain real experience</h3><p>Finish a scoped project and keep the work.</p></article>
-    <article class="card"><h3>${person.canPaid ? "Earn money" : "Practice skills"}</h3><p>${person.canPaid ? "Budgets are shown before you apply." : "Discovery projects build a private portfolio."}</p></article>
-    <article class="card"><h3>Build your skills</h3><p>Each project lists what you will practice.</p></article>
-  </div>
-  <h2>Featured opportunities</h2>
+  ${reelRow("youth")}
+  ${categoryRow()}
   <div class="grid">${featured.map(projectCard).join("")}</div>`;
 }
 
 function homeOwner() {
-  return `<section class="hero">
-    <p class="pill clay">Business studio</p>
-    <h1>Turn a need into projects.</h1>
-    <p class="lede">Describe the work in plain language. Review the split. Approve and record a budget before anything is listed.</p>
-    <a class="btn clay" href="#/create">Create opportunities</a>
+  return `<section class="hero-visual">
+    <img src="media/hero-employer.jpg" alt="">
+    <div class="hero-copy">
+      <p class="pill clay">Employer</p>
+      <h1>Post the work.</h1>
+      <a class="btn clay" href="#/create">Create listing</a>
+    </div>
   </section>
-  <div class="grid">
-    <article class="card"><h3>Drafts</h3><p>${state.drafts.length} generated projects waiting for your edit.</p></article>
-    <article class="card"><h3>Funded</h3><p>${Object.keys(state.funded).length} projects with a recorded commitment.</p></article>
-    <article class="card"><h3>No internship program required</h3><p>One need can become several small projects.</p></article>
-  </div>`;
+  ${reelRow("employer")}
+  ${categoryRow()}`;
 }
 
 function homeAdult(kind) {
@@ -217,9 +232,7 @@ function explore() {
   const person = people[state.role];
   const list = visibleProjects();
   const heading = person.canPaid ? "Projects you can apply for" : "Discovery projects";
-  return `<h1>${heading}</h1>
-    <p class="lede">${person.canPaid ? "Matched by age and skill. No bidding." : "Personal and educational projects. Paid listings are hidden for ages 13–15."}</p>
-    <div class="grid">${list.map(projectCard).join("")}</div>`;
+  return `<h1>${heading}</h1>${categoryRow()}<div class="grid">${list.map(projectCard).join("")}</div>`;
 }
 
 function projectView(id) {

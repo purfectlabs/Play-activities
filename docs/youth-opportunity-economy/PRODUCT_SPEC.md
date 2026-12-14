@@ -1,16 +1,16 @@
-# Launchpad product spec
+# Callback product spec
 
-Working name: **Launchpad**. Illustrative tagline from the concept: “Your future starts here.”
+Working name: **Callback**. Tagline: “Get the callback.”
 
-Status: planning document. No application is specified for build in this document.
+Status: product spec. The version 1 pilot app lives in `app/`. It records budget commitments and does not move money.
 
 This is product planning, not legal advice. Paid work for people aged 16 and 17 stays gated on a legal review of employment status, pay, hours, and prohibited occupations before any real payout.
 
-Names that have not been checked for trademark or domain availability: Launchpad, FirstGig, YouthWorks, NextForge, SkillSpring, FutureFoundry. Launchpad is the name used in this spec because it matches the concept mock.
+Names that have not been checked for trademark or domain availability: Callback, Fame, Rudy, Drumline, Runway, YouthWorks, NextForge, SkillSpring, FutureFoundry, and the earlier working names Launchpad and FirstGig. Callback is the name used in this spec. FirstGig was set aside because it sounded like freelancing.
 
 ## Mission
 
-Launchpad creates opportunities for young people. It turns a real business need into structured projects, helps a young person complete those projects under supervision, and records the finished work as evidence of skill.
+Callback creates opportunities for young people. It turns a real business need into structured projects, helps a young person complete those projects under supervision, and records the finished work as evidence of skill.
 
 A young person can enter without prior work experience, money, professional connections, or a chosen career, and leave with completed work, a verified portfolio, and a clearer picture of what they can do next.
 
@@ -42,7 +42,7 @@ Matching tools help people who already qualify for openings that employers have 
   - [Ages 14–15, non-agricultural work](https://www.dol.gov/agencies/whd/youthrules/young-workers/non-ag-14-15)
   - [Ages 16–17, non-agricultural work](https://www.dol.gov/agencies/whd/youthrules/young-workers/non-ag-16-17)
   - [FLSA child labor fact sheet](https://www.dol.gov/agencies/whd/fact-sheets/43-child-labor-non-agriculture)
-- Under 13 is out of the product. [COPPA](https://www.ftc.gov/business-guidance/resources/complying-coppa-frequently-asked-questions) requires verifiable parental consent before a covered service collects personal information from a child under 13. Launchpad will not be directed at children under 13 and will not knowingly collect their personal information.
+- Under 13 is out of the product. [COPPA](https://www.ftc.gov/business-guidance/resources/complying-coppa-frequently-asked-questions) requires verifiable parental consent before a covered service collects personal information from a child under 13. Callback will not be directed at children under 13 and will not knowingly collect their personal information.
 
 ## Users
 
@@ -186,13 +186,13 @@ Payment design is deferred. Before minors are paid, legal review must decide whe
 
 These notes describe public product pages as of December 2026. They are a planning baseline. The market gap still needs pilot validation.
 
-| Platform | What it does | Relevance to Launchpad |
+| Platform | What it does | Relevance to Callback |
 | --- | --- | --- |
-| [Internships.com](https://www.internships.com/) | Chegg career product. Matches students to existing internship listings, ranks listings against a resume, tailors resumes and cover letters, helps with applications and alumni outreach, and points students to skill courses. | Helps a student pursue openings that already exist. Launchpad’s job is to create the opening. |
+| [Internships.com](https://www.internships.com/) | Chegg career product. Matches students to existing internship listings, ranks listings against a resume, tailors resumes and cover letters, helps with applications and alumni outreach, and points students to skill courses. | Helps a student pursue openings that already exist. Callback’s job is to create the opening. |
 | [Parker Dewey](https://www.parkerdewey.com/faq) | Paid micro-internships, typically 10–40 hours, fixed fee, with payment handled by the platform. Participants must be at least 18. | Closest paid-project model. Age floor leaves high school students out. |
 | [Riipen](https://help.riipen.com/en/articles/7336872-creating-a-project) | Employers create projects from a template, from scratch, or by generating a draft from a short goal. Projects are matched through educator-led experiences. Paid programs such as [Level UP](https://www.riipen.com/levelup) and [FuturePath](https://help.riipen.com/en/articles/11101100-riipen-futurepath-faqs) are built around eligible Canadian post-secondary students. | AI project drafting already exists. The opening is youth-first creation in the US: one business need split into several small projects a business approves and funds before they are listed. |
-| [Pathful Opportunities](https://opportunities.pathful.com/) | Local employers post internships, apprenticeships, job shadows, and employment. Schools connect students, approve placements, and track work-based learning. | School administration and matching to posted openings. Launchpad can later feed completed projects into that kind of school record. Version 1 does not replace a district work-based learning system. |
-| [Risers](https://risers.org/students/) | High-school career guides, public opportunities, and student participation with parental or guardian consent under 18. Each opportunity can set its own age rules. | Youth career exploration. Launchpad adds business-funded project creation and verified work evidence. |
+| [Pathful Opportunities](https://opportunities.pathful.com/) | Local employers post internships, apprenticeships, job shadows, and employment. Schools connect students, approve placements, and track work-based learning. | School administration and matching to posted openings. Callback can later feed completed projects into that kind of school record. Version 1 does not replace a district work-based learning system. |
+| [Risers](https://risers.org/students/) | High-school career guides, public opportunities, and student participation with parental or guardian consent under 18. Each opportunity can set its own age rules. | Youth career exploration. Callback adds business-funded project creation and verified work evidence. |
 
 ## Revenue hypotheses
 
@@ -229,8 +229,10 @@ Version 1 does not implement billing. The pilot records whether a business will 
 - Legal review before anyone under 18 is paid
 - Whether the pilot uses recorded budget commitments only, or a later-approved payment method
 - Public portfolio visibility for ages 16–17 after consent
-- Final product name
+- Trademark and domain check for Callback
 
-## Related document
+## Related documents
 
 The pilot that tests this spec is in [PILOT_PLAN.md](PILOT_PLAN.md).
+
+The later product direction, including two-sided signup, US verification, listings without platform payments, agreements, portfolios, and AI matching, is in [BUILD_RECORD.md](BUILD_RECORD.md). Where the two differ, the build record is the current direction for the next build.
